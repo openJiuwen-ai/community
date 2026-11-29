@@ -1,0 +1,30 @@
+name: sig-co-rsi
+description: The CO-RSI SIG maintains the CO-RSI project.
+mailing_list: NA
+meeting_url: NA
+mature_level: startup
+maintainers:
+- atomgit_id: deyang
+  name: lideyang
+  organization: Huawei
+  email: lideyang2@huawei.com
+- atomgit_id: guoyork
+  name: 郭永康
+  organization: Huawei
+  email: guoyongkang8@huawei.com
+repositories:
+- repo:
+  - openJiuwen/co-rsi
+  committers:
+  - atomgit_id: z2tng
+    name: zhangzhongteng
+    organization: Huawei
+    email: zhangzhongteng1@huawei.com
+  - atomgit_id: shiruifeng1116
+    name: 石瑞枫
+    organization: Huawei
+    email: shiruifeng@huawei.com
+  - atomgit_id: liufangchao
+    name: 刘方超
+    organization: Huawei
+    email: liufangchao@huawei.com

@@ -1,0 +1,34 @@
+name: sig-agent-core-rust
+description: The sig-agent-rust team is responsible for manage agent-core-rust
+mailing_list: NA
+meeting_url: NA
+mature_level: startup
+maintainers:
+- atomgit_id: RiverZmm
+  name: huanghe
+  orgnization: Huawei
+  email: huanghe39@huawei.com  
+- atomgit_id: caoxiya95
+  name: caoxiya95
+  orgnization: Huawei
+  email: caoxiya1@huawei.com
+- atomgit_id: hupii
+  name: liwei-hupii
+  orgnization: Huawei
+  email: liwei.levi@huawei.com
+repositories:
+- repo:
+  - openJiuwen/agent-core-rust
+  committers:
+  - atomgit_id: yansongxxx
+    name: yansongxxx
+    orgnization: Huawei
+    email: xuyansong1@huawei.com
+  - atomgit_id: gcw_gZixrF5u
+    name: wangrui
+    orgnization: Huawei
+    email: wangrui208@huawei.com 
+  - atomgit_id: xinxinli123
+    name: xinxinli123
+    orgnization: Huawei
+    email: lixin343@huawei.com

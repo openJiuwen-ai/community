@@ -80,7 +80,7 @@
 | -------- | -------- | -------- |
 | 1 | 注册 GitCode 账号，配置 SSH 公钥 | 贡献指南"环境准备"一节 |
 | 2 | 签署 CLA（个人或企业） | 贡献指南、[CLA 使用指南](../cla/cla使用指南.md) |
-| 3 | Fork 目标仓库并克隆到本地 | 贡献指南"Fork 仓库"、"克隆到本地"两节 |
+| 3 | Fork 目标仓库并克隆到本地 | 贡献指南"从云上Fork代码分支"、"把Fork仓下载到本地"两节 |
 | 4 | 阅读目标仓库的 README 与贡献指南，确认环境要求与 License | 目标仓库 |
 
 ### 5.2 分支与提交
@@ -91,7 +91,7 @@ git checkout -b hackathon/<队伍名>-<题目简称> origin/main
 
 # 开发完成后提交。-s 表示 sign-off，签署邮箱须与签署 CLA 的邮箱一致
 git add .
-git commit -sm "feat(scope): add xxx"
+git commit -sm "feat: xxx"
 
 # 推送到 fork 仓
 git push origin hackathon/<队伍名>-<题目简称>
@@ -100,7 +100,7 @@ git push origin hackathon/<队伍名>-<题目简称>
 | 要求 | 说明 |
 | -------- | -------- |
 | 分支命名 | 建议 `hackathon/<队伍名>-<题目简称>`，一支队伍一个分支、一个 PR |
-| 提交信息 | 英文，格式 `<type>(<scope>): <subject>`，type 取 feat、fix、docs、test 等，详见贡献指南"提交信息规范" |
+| 提交信息 | 英文，采用约定式提交（Conventional Commits），type 取 feat、fix、docs、test 等，示例 `feat: xxx`，详见贡献指南"代码提交(git clone场景)"一节 |
 | 签名 | 每个提交带 sign-off（`git commit -s`）。机器人按 Commit 邮箱校验 CLA，Git 邮箱与 CLA 签署邮箱不一致时校验失败 |
 | 代码风格 | Python 遵循 [PEP 8](https://pep8.org/)，JavaScript 遵循 [openJiuwen JavaScript 编码规范](../contribute/style-guide/openJiuwen-JavaScript-coding-style-guide.md)，设计遵循 [openJiuwen 安全设计规范](../contribute/style-guide/openJiuwen-security-design-guide.md) |
 | 禁止提交 | 密钥、token、账号密码、内部地址、大体积二进制文件 |

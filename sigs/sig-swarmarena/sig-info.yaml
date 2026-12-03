@@ -1,0 +1,30 @@
+name: sig-swarmarena
+description: The SwarmArena SIG maintains the SwarmArena project.
+mailing_list: NA
+meeting_url: NA
+mature_level: startup
+maintainers:
+- atomgit_id: Feng-Wang
+  name: 王峰
+  organization: Huawei
+  email: wf.wangfeng@huawei.com
+- atomgit_id: kangwei01
+  name: 康伟
+  organization: Huawei
+  email: kangwei13@huawei.com
+- atomgit_id: xinyu-jiuwen
+  name: 张鑫宇
+  organization: Huawei & Renmin University of China
+  email: zhangxinyu35@huawei.com & zhangxinyu1995@ruc.edu.cn
+repositories:
+- repo:
+  - openJiuwen/SwarmArena
+  committers:
+  - atomgit_id: Tiffany_F
+    name: 冯浩宇
+    organization: Huawei
+    email: fenghaoyu1@huawei.com
+  - atomgit_id: shiruifeng1116
+    name: 石瑞枫
+    organization: Huawei
+    email: shiruifeng@huawei.com

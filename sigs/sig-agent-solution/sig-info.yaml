@@ -12,6 +12,19 @@ maintainers:
   name: xingchao_ml
   orgnization: Huawei
   email: xingchao.ml@huawei.com
+- atomgit_id: finauro
+  name: finauro
+  orgnization: Huawei
+  email: phegi.pan@huawei.com
+- atomgit_id: LeapJim
+  name: LeapJim
+  orgnization: Huawei
+  email: zhangjinyue@huawei.com
+- atomgit_id: zwiori  
+  name: zwiori
+  orgnization: Huawei
+  email: victor.zhengwei@huawei.com
+
 repositories:
 - repo:
   - openJiuwen/agent-solution
@@ -28,3 +41,23 @@ repositories:
     name: xiaoming
     orgnization: Huawei
     email: xiaoming.xiaoming@huawei.com
+  - atomgit_id: finauro
+    name: finauro
+    orgnization: Huawei
+    email: phegi.pan@huawei.com
+  - atomgit_id: chenrooney
+    name: chenrooney
+    orgnization: Huawei
+    email: chenwenjie5@huawei.com
+  - atomgit_id: martin_liang
+    name: martin_liang
+    orgnization: Huawei
+    email: libliang@163.com
+  - atomgit_id: q8107489    
+    name: q8107489
+    orgnization: Huawei
+    email: qiaolei5@huawei.com
+  - atomgit_id: bleub
+    name: bleub
+    orgnization: Huawei
+    email: mengxian2@huawei.com

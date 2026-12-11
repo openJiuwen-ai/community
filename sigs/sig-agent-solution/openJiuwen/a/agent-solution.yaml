@@ -7,4 +7,6 @@ branches:
   type: protected
 - name: finance
   type: protected
+- name: develop
+  type: protected
 type: public

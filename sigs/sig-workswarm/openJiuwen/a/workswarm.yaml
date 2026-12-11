@@ -1,0 +1,6 @@
+name: workswarm
+description: WorkSwarm builds JiuwenSwarm product distributions with selected applications and plugins.
+branches:
+- name: main
+  type: protected
+type: private

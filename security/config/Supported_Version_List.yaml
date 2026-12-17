@@ -1,0 +1,81 @@
+# openJiuwen 安全漏洞扫描支持版本清单
+# 说明：
+#   1. 顶层 key 为仓库名，version 为该仓库需要进行安全漏洞感知与修复的版本/分支列表；
+#   2. 默认分支由各仓库 Maintainer 维护，发布 LTS/Release 版本后应及时补充对应版本分支；
+#   3. 本清单用于 cve-manager 与安全漏洞扫描工具的扫描范围配置，更新须经安全响应工作组确认。
+
+agent-core:
+  version:
+    - develop
+
+agent-protocol:
+  version:
+    - develop
+
+agent-runtime:
+  version:
+    - develop
+
+agent-runtime-java:
+  version:
+    - develop
+
+agent-core-rust:
+  version:
+    - main
+
+agent-core-java:
+  version:
+    - develop
+
+agent-security:
+  version:
+    - develop
+
+agent-solution:
+  version:
+    - main
+
+agent-store:
+  version:
+    - main
+
+agent-studio:
+  version:
+    - develop
+
+agent-tools:
+  version:
+    - dev
+
+agent-gateway:
+  version:
+    - develop
+
+agent-memory:
+  version:
+    - mem2.0
+
+model-router:
+  version:
+    - main
+
+skillhub:
+  version:
+    - develop
+
+jiuwenswarm:
+  version:
+    - develop
+
+relay-claw:
+  version:
+    - main
+
+deepsearch:
+  version:
+    - dev
+
+community:
+  version:
+    - main

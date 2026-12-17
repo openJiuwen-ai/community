@@ -1,0 +1,29 @@
+# openJiuwen 第三方开源软件登记清单（SBOM 数据源）
+# 说明：
+#   1. 顶层 key 为仓库名，其下每个 key 为组件名；
+#   2. 所有在社区仓库中直接引入的三方依赖均须登记，新增、升级、删除依赖时须同步更新本清单；
+#   3. handler 为组件责任人（对应仓库 Maintainer 或 Committer），负责跟踪该组件的许可证与安全漏洞；
+#   4. 本清单供 cve-manager、许可证合规扫描与 SBOM 生成工具消费。
+#
+# 字段说明：
+#   cpeName    组件 CPE 名称，用于漏洞匹配
+#   version    当前使用的版本
+#   language   编程语言
+#   license    许可证名称
+#   url        组件官方地址
+#   handler    组件责任人（GitCode 账号）
+#   milestone  引入时所属的 SIG 或里程碑
+#   schName    软件对应名称/短名，用于 CPE 匹配
+#
+# 示例（登记时取消注释并替换为实际信息）：
+# agent-core:
+#   aiohttp:
+#     cpeName: aiohttp
+#     version: 3.14.4
+#     language: Python
+#     license: Apache License V2.0
+#     url: https://github.com/aio-libs/aiohttp
+#     handler: <maintainer-id>
+#     milestone: <SIG-name>
+#     schName: aiohttp
+repos: {}

@@ -42,13 +42,14 @@
 
 ### 3.5 Committer
 
+- 代码检视时按[代码检视 Checklist 运作机制](code_review_checklist_mechanism.md)完成必检项确认（空指针校验、返回值校验、内存释放、密钥加载与释放、异常处理与错误记录等），并要求代码符合[Python 安全编码规范](coding_guild_python_zh_cn.md) / [C++ 安全编码规范](coding_guild_cpp_zh_cn.md)；
 - 代码检视时核查安全设计与实现：认证鉴权、输入校验、敏感数据处理、密钥管理、Agent 与大模型安全等；
 - 核查新引入三方依赖的许可证合规与版本合理性；
 - 对标记为`安全问题`的私有 issue 严格保密，不公开传播漏洞细节。
 
 ### 3.6 Contributor
 
-- 学习并遵循社区安全设计规范，在设计与编码阶段落实安全要求；
+- 学习并遵循社区安全设计规范与安全编码规范，在设计与编码阶段落实安全要求；
 - 发现疑似安全漏洞时，通过私有 issue 或[社区公共邮箱](mailto:contact@openjiuwen.com)负责任地上报，不在公开渠道披露细节；
 - 不在仓库任何分支上传违法违规明文内容、密钥及内部涉密信息。
 
@@ -97,6 +98,9 @@
 - [社区安全漏洞治理及披露](../contribute/社区安全漏洞治理及披露.md)
 - [网络安全事件管理](../contribute/网络安全事件管理.md)
 - [开源安全设计指南](security_design_guild_zh_cn.md)
-- [三方依赖管理要求](third_party_dependency_management.md)
+- [Python 安全编码规范](coding_guild_python_zh_cn.md) / [C++ 安全编码规范](coding_guild_cpp_zh_cn.md)
+- [代码检视 Checklist 运作机制](code_review_checklist_mechanism.md) / [典型违反安全编码案例](security_coding_violation_cases.md)
+- [三方依赖管理要求](third_party_dependency_management.md) / [三方依赖漏洞 issue 分析规程](cve_issue_analysis_guide.md)
+- [疑似安全漏洞上报模板](template/report-template_zh_cn.md)
 - [禁止内容与禁用词扫描说明](blacklist.md)
 - [openJiuwen社区章程](../coreteam/openJiuwen社区章程.md)

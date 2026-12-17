@@ -32,3 +32,11 @@ repositories:
     name: D-0771
     orgnization: Huawei
     email: dingyichen1@huawei.com
+  - atomgit_id: hjj12345678_
+    name: 何家劲
+    orgnization: Huawei
+    email: hejiajin@huawei.com
+  - atomgit_id: cyz95
+    name: 曹玉哲
+    orgnization: Huawei
+    email: smile.caoyuzhe@huawei.com

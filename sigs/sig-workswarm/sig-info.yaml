@@ -6,7 +6,7 @@ mature_level: startup
 maintainers:
 - atomgit_id: wangxiaolong100
   name: wangxiaolong
-  orgnization: Huawei
+  organization: Huawei
   email: wangxiaolong100@huawei.com
 repositories:
 - repo:
@@ -14,5 +14,5 @@ repositories:
   committers:
   - atomgit_id: XinchenZzz
     name: zhangxinchen
-    orgnization: Huawei
+    organization: Huawei
     email: 279219073@qq.com

@@ -3,4 +3,4 @@ description: WorkSwarm builds JiuwenSwarm product distributions with selected ap
 branches:
 - name: main
   type: protected
-type: private
+type: public

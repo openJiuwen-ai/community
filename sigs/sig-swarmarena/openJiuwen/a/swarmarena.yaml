@@ -1,0 +1,8 @@
+name: swarmarena
+description: SwarmArena is a unified platform for running, reproducing, and comparing multiple AI agents across multiple benchmarks, with standardized results and evidence.
+branches:
+- name: develop
+  type: protected
+- name: main
+  type: protected
+type: public
